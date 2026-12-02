@@ -300,6 +300,40 @@
   ],
   "expenses": [
     {
+      "id": 1796195050066,
+      "amount": 218000,
+      "payerId": 14,
+      "splits": [
+        {
+          "memberId": 3,
+          "amount": 36333
+        },
+        {
+          "memberId": 5,
+          "amount": 36333
+        },
+        {
+          "memberId": 12,
+          "amount": 36333
+        },
+        {
+          "memberId": 14,
+          "amount": 36333
+        },
+        {
+          "memberId": 19,
+          "amount": 36333
+        },
+        {
+          "memberId": 39,
+          "amount": 36335
+        }
+      ],
+      "note": "cf sáng 30/11",
+      "date": "2026-11-30",
+      "createdAt": "2026-12-02T07:04:10.067Z"
+    },
+    {
       "id": 1796177225421,
       "amount": 206000,
       "payerId": 1,
@@ -12535,5 +12569,5 @@
     }
   },
   "nextMemberId": 50,
-  "savedAt": "2026-12-02T02:07:05.421Z"
+  "savedAt": "2026-12-02T07:04:10.067Z"
 }
