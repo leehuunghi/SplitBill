@@ -300,6 +300,28 @@
   ],
   "expenses": [
     {
+      "id": 1796177225421,
+      "amount": 206000,
+      "payerId": 1,
+      "splits": [
+        {
+          "memberId": 3,
+          "amount": 68667
+        },
+        {
+          "memberId": 6,
+          "amount": 68667
+        },
+        {
+          "memberId": 9,
+          "amount": 68666
+        }
+      ],
+      "note": "mì khuya 1/12",
+      "date": "2026-12-01",
+      "createdAt": "2026-12-02T02:07:05.421Z"
+    },
+    {
       "id": 1796177189764,
       "amount": 276500,
       "payerId": 1,
@@ -12513,5 +12535,5 @@
     }
   },
   "nextMemberId": 50,
-  "savedAt": "2026-12-02T02:06:29.764Z"
+  "savedAt": "2026-12-02T02:07:05.421Z"
 }
