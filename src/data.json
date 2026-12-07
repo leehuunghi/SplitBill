@@ -300,6 +300,40 @@
   ],
   "expenses": [
     {
+      "id": 1796609392610,
+      "amount": 363000,
+      "payerId": 1,
+      "splits": [
+        {
+          "memberId": 8,
+          "amount": 49000
+        },
+        {
+          "memberId": 9,
+          "amount": 64000
+        },
+        {
+          "memberId": 11,
+          "amount": 55000
+        },
+        {
+          "memberId": 14,
+          "amount": 100000
+        },
+        {
+          "memberId": 18,
+          "amount": 49000
+        },
+        {
+          "memberId": 46,
+          "amount": 46000
+        }
+      ],
+      "note": "ăn trưa 4/12",
+      "date": "2026-12-04",
+      "createdAt": "2026-12-07T02:09:52.610Z"
+    },
+    {
       "id": 1796285254168,
       "amount": 223000,
       "payerId": 1,
@@ -12761,5 +12795,5 @@
     }
   },
   "nextMemberId": 50,
-  "savedAt": "2026-12-07T02:07:59.345Z"
+  "savedAt": "2026-12-07T02:09:52.611Z"
 }
