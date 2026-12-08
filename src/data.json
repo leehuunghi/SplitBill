@@ -300,6 +300,32 @@
   ],
   "expenses": [
     {
+      "id": 1796713228415,
+      "amount": 120600,
+      "payerId": 1,
+      "splits": [
+        {
+          "memberId": 8,
+          "amount": 30150
+        },
+        {
+          "memberId": 9,
+          "amount": 30150
+        },
+        {
+          "memberId": 12,
+          "amount": 30150
+        },
+        {
+          "memberId": 19,
+          "amount": 30150
+        }
+      ],
+      "note": "Trung Nguyên 7/12",
+      "date": "2026-12-08",
+      "createdAt": "2026-12-08T07:00:28.415Z"
+    },
+    {
       "id": 1796713167719,
       "amount": 256360,
       "payerId": 1,
@@ -12837,5 +12863,5 @@
     }
   },
   "nextMemberId": 50,
-  "savedAt": "2026-12-08T06:59:27.719Z"
+  "savedAt": "2026-12-08T07:00:28.415Z"
 }
