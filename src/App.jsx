@@ -148,7 +148,7 @@ const normalizeLoadedData = rawData => {
 const isSuperAdminPath = () => {
   if (typeof window === 'undefined') return false;
   const normalizedPathname = window.location.pathname.replace(/\/+$/, '') || '/';
-  return normalizedPathname === '/superadmin';
+  return normalizedPathname === '/huni';
 };
 
 const isPhatPath = () => {
@@ -244,7 +244,7 @@ const SplitWiseTool = () => {
     return Number.isFinite(parsedValue) && parsedValue > 0 ? parsedValue : null;
   });
   const toastTimerRef = useRef(null);
-  const saveRouteLabel = isSuperAdmin ? '/superadmin' : isRestrictedAdmin ? '/phat' : '/';
+  const saveRouteLabel = isSuperAdmin ? '/huni' : isRestrictedAdmin ? '/phat' : '/';
 
   const showAdminToast = (type, message) => {
     if (!isAdminView) return;
