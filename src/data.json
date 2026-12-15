@@ -300,6 +300,24 @@
   ],
   "expenses": [
     {
+      "id": 1797318007451,
+      "amount": 27000,
+      "payerId": 1,
+      "splits": [
+        {
+          "memberId": 10,
+          "amount": 11500
+        },
+        {
+          "memberId": 19,
+          "amount": 15500
+        }
+      ],
+      "note": "cf xế 15/12",
+      "date": "2026-12-15",
+      "createdAt": "2026-12-15T07:00:07.451Z"
+    },
+    {
       "id": 1797317954111,
       "amount": 151200,
       "payerId": 1,
@@ -13315,5 +13333,5 @@
     }
   },
   "nextMemberId": 50,
-  "savedAt": "2026-12-15T06:59:14.112Z"
+  "savedAt": "2026-12-15T07:00:07.451Z"
 }
