@@ -300,6 +300,44 @@
   ],
   "expenses": [
     {
+      "id": 1797440935122,
+      "amount": 4028000,
+      "payerId": 1,
+      "splits": [
+        {
+          "memberId": 4,
+          "amount": 1000000
+        },
+        {
+          "memberId": 7,
+          "amount": 504000
+        },
+        {
+          "memberId": 8,
+          "amount": 504000
+        },
+        {
+          "memberId": 9,
+          "amount": 508000
+        },
+        {
+          "memberId": 11,
+          "amount": 504000
+        },
+        {
+          "memberId": 46,
+          "amount": 504000
+        },
+        {
+          "memberId": 49,
+          "amount": 504000
+        }
+      ],
+      "note": "Nhậu tối t4",
+      "date": "2026-12-16",
+      "createdAt": "2026-12-16T17:08:55.122Z"
+    },
+    {
       "id": 1797407542721,
       "amount": 120000,
       "payerId": 40,
@@ -13411,5 +13449,5 @@
     }
   },
   "nextMemberId": 50,
-  "savedAt": "2026-12-16T07:52:22.721Z"
+  "savedAt": "2026-12-16T17:08:55.122Z"
 }
