@@ -300,6 +300,40 @@
   ],
   "expenses": [
     {
+      "id": 1797708038518,
+      "amount": 3000000,
+      "payerId": 1,
+      "splits": [
+        {
+          "memberId": 2,
+          "amount": 500000
+        },
+        {
+          "memberId": 3,
+          "amount": 500000
+        },
+        {
+          "memberId": 4,
+          "amount": 500000
+        },
+        {
+          "memberId": 6,
+          "amount": 500000
+        },
+        {
+          "memberId": 7,
+          "amount": 500000
+        },
+        {
+          "memberId": 9,
+          "amount": 500000
+        }
+      ],
+      "note": "A",
+      "date": "2026-12-19",
+      "createdAt": "2026-12-19T19:20:38.518Z"
+    },
+    {
       "id": 1797707979726,
       "amount": 6000000,
       "payerId": 1,
@@ -13603,5 +13637,5 @@
     }
   },
   "nextMemberId": 50,
-  "savedAt": "2026-12-19T19:19:39.726Z"
+  "savedAt": "2026-12-19T19:20:38.518Z"
 }
