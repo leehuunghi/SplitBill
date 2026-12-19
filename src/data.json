@@ -300,6 +300,36 @@
   ],
   "expenses": [
     {
+      "id": 1797707979726,
+      "amount": 6000000,
+      "payerId": 1,
+      "splits": [
+        {
+          "memberId": 2,
+          "amount": 2000000
+        },
+        {
+          "memberId": 3,
+          "amount": 1000000
+        },
+        {
+          "memberId": 6,
+          "amount": 1000000
+        },
+        {
+          "memberId": 7,
+          "amount": 1000000
+        },
+        {
+          "memberId": 19,
+          "amount": 1000000
+        }
+      ],
+      "note": "Rút tiền mặt",
+      "date": "2026-12-19",
+      "createdAt": "2026-12-19T19:19:39.726Z"
+    },
+    {
       "id": 1797577025757,
       "amount": 20979,
       "payerId": 1,
@@ -13573,5 +13603,5 @@
     }
   },
   "nextMemberId": 50,
-  "savedAt": "2026-12-18T14:50:18.839Z"
+  "savedAt": "2026-12-19T19:19:39.726Z"
 }
