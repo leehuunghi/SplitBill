@@ -300,6 +300,40 @@
   ],
   "expenses": [
     {
+      "id": 1797732074391,
+      "amount": 600000,
+      "payerId": 1,
+      "splits": [
+        {
+          "memberId": 2,
+          "amount": 100000
+        },
+        {
+          "memberId": 3,
+          "amount": 100000
+        },
+        {
+          "memberId": 6,
+          "amount": 100000
+        },
+        {
+          "memberId": 7,
+          "amount": 100000
+        },
+        {
+          "memberId": 11,
+          "amount": 100000
+        },
+        {
+          "memberId": 39,
+          "amount": 100000
+        }
+      ],
+      "note": "Đua heo chó",
+      "date": "2026-12-20",
+      "createdAt": "2026-12-20T02:01:14.391Z"
+    },
+    {
       "id": 1797731761457,
       "amount": 9000000,
       "payerId": 1,
@@ -13683,5 +13717,5 @@
     }
   },
   "nextMemberId": 50,
-  "savedAt": "2026-12-20T01:56:01.457Z"
+  "savedAt": "2026-12-20T02:01:14.391Z"
 }
