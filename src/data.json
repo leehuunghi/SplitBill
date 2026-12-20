@@ -11312,6 +11312,14 @@
   ],
   "payments": [
     {
+      "id": 1797733168629,
+      "memberId": 9,
+      "amount": 2446420,
+      "type": "pay",
+      "note": "Complete thanh toán",
+      "createdAt": "2026-12-20T02:19:28.629Z"
+    },
+    {
       "id": 1797732131660,
       "memberId": 4,
       "amount": 1000000,
@@ -13759,5 +13767,5 @@
     }
   },
   "nextMemberId": 50,
-  "savedAt": "2026-12-20T02:19:15.686Z"
+  "savedAt": "2026-12-20T02:19:28.629Z"
 }
