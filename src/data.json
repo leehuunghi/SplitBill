@@ -11314,7 +11314,7 @@
     {
       "id": 1797733191986,
       "memberId": 7,
-      "amount": 3038420,
+      "amount": 1,
       "type": "pay",
       "note": "Complete thanh toán",
       "createdAt": "2026-12-20T02:19:51.986Z"
@@ -13783,5 +13783,5 @@
     }
   },
   "nextMemberId": 50,
-  "savedAt": "2026-12-20T02:20:48.851Z"
+  "savedAt": "2026-12-20T02:20:58.710Z"
 }
