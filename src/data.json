@@ -300,6 +300,52 @@
   ],
   "expenses": [
     {
+      "id": 1797731761457,
+      "amount": 9000000,
+      "payerId": 1,
+      "splits": [
+        {
+          "memberId": 2,
+          "amount": 1500000
+        },
+        {
+          "memberId": 3,
+          "amount": 1500000
+        },
+        {
+          "memberId": 4,
+          "amount": 500000
+        },
+        {
+          "memberId": 6,
+          "amount": 1500000
+        },
+        {
+          "memberId": 7,
+          "amount": 500000
+        },
+        {
+          "memberId": 8,
+          "amount": 1500000
+        },
+        {
+          "memberId": 9,
+          "amount": 500000
+        },
+        {
+          "memberId": 19,
+          "amount": 750000
+        },
+        {
+          "memberId": 39,
+          "amount": 750000
+        }
+      ],
+      "note": "Ăn khuya",
+      "date": "2026-12-20",
+      "createdAt": "2026-12-20T01:56:01.457Z"
+    },
+    {
       "id": 1797708038518,
       "amount": 3000000,
       "payerId": 1,
@@ -13637,5 +13683,5 @@
     }
   },
   "nextMemberId": 50,
-  "savedAt": "2026-12-19T19:20:38.518Z"
+  "savedAt": "2026-12-20T01:56:01.457Z"
 }
