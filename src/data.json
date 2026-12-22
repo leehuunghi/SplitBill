@@ -300,6 +300,24 @@
   ],
   "expenses": [
     {
+      "id": 1797908720336,
+      "amount": 135000,
+      "payerId": 1,
+      "splits": [
+        {
+          "memberId": 9,
+          "amount": 67500
+        },
+        {
+          "memberId": 11,
+          "amount": 67500
+        }
+      ],
+      "note": "ăn trưa siêu thị 21/12",
+      "date": "2026-12-21",
+      "createdAt": "2026-12-22T03:05:20.336Z"
+    },
+    {
       "id": 1797905187791,
       "amount": 173000,
       "payerId": 14,
@@ -13943,5 +13961,5 @@
     }
   },
   "nextMemberId": 50,
-  "savedAt": "2026-12-22T03:04:07.389Z"
+  "savedAt": "2026-12-22T03:05:20.336Z"
 }
