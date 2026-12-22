@@ -300,6 +300,40 @@
   ],
   "expenses": [
     {
+      "id": 1797905091786,
+      "amount": 190000,
+      "payerId": 14,
+      "splits": [
+        {
+          "memberId": 8,
+          "amount": 31667
+        },
+        {
+          "memberId": 11,
+          "amount": 31667
+        },
+        {
+          "memberId": 14,
+          "amount": 31667
+        },
+        {
+          "memberId": 19,
+          "amount": 31667
+        },
+        {
+          "memberId": 39,
+          "amount": 31667
+        },
+        {
+          "memberId": 40,
+          "amount": 31665
+        }
+      ],
+      "note": "2land CT",
+      "date": "2026-12-20",
+      "createdAt": "2026-12-22T02:04:51.786Z"
+    },
+    {
       "id": 1797905016896,
       "amount": 100000,
       "payerId": 14,
@@ -13871,5 +13905,5 @@
     }
   },
   "nextMemberId": 50,
-  "savedAt": "2026-12-22T02:03:36.896Z"
+  "savedAt": "2026-12-22T02:04:51.786Z"
 }
