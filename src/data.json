@@ -300,6 +300,36 @@
   ],
   "expenses": [
     {
+      "id": 1797905187791,
+      "amount": 173000,
+      "payerId": 14,
+      "splits": [
+        {
+          "memberId": 3,
+          "amount": 34600
+        },
+        {
+          "memberId": 12,
+          "amount": 34600
+        },
+        {
+          "memberId": 14,
+          "amount": 34600
+        },
+        {
+          "memberId": 19,
+          "amount": 34600
+        },
+        {
+          "memberId": 39,
+          "amount": 34600
+        }
+      ],
+      "note": "Cà phê sáng 21/12",
+      "date": "2026-12-21",
+      "createdAt": "2026-12-22T02:06:27.791Z"
+    },
+    {
       "id": 1797905091786,
       "amount": 190000,
       "payerId": 14,
@@ -13905,5 +13935,5 @@
     }
   },
   "nextMemberId": 50,
-  "savedAt": "2026-12-22T02:04:51.786Z"
+  "savedAt": "2026-12-22T02:06:27.791Z"
 }
