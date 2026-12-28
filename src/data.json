@@ -300,6 +300,20 @@
   ],
   "expenses": [
     {
+      "id": 1798432095130,
+      "amount": 586000,
+      "payerId": 1,
+      "splits": [
+        {
+          "memberId": 4,
+          "amount": 586000
+        }
+      ],
+      "note": "sinh tố 24/12 noel",
+      "date": "2026-12-24",
+      "createdAt": "2026-12-28T04:28:15.130Z"
+    },
+    {
       "id": 1798087243971,
       "amount": 181840,
       "payerId": 1,
@@ -14001,5 +14015,5 @@
     }
   },
   "nextMemberId": 50,
-  "savedAt": "2026-12-24T04:40:43.981Z"
+  "savedAt": "2026-12-28T04:28:15.130Z"
 }
