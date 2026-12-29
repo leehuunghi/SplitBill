@@ -300,6 +300,40 @@
   ],
   "expenses": [
     {
+      "id": 1798562584021,
+      "amount": 210000,
+      "payerId": 1,
+      "splits": [
+        {
+          "memberId": 2,
+          "amount": 35000
+        },
+        {
+          "memberId": 3,
+          "amount": 35000
+        },
+        {
+          "memberId": 4,
+          "amount": 35000
+        },
+        {
+          "memberId": 6,
+          "amount": 35000
+        },
+        {
+          "memberId": 7,
+          "amount": 35000
+        },
+        {
+          "memberId": 9,
+          "amount": 35000
+        }
+      ],
+      "note": "Hủ tíu mì",
+      "date": "2026-12-29",
+      "createdAt": "2026-12-29T16:43:04.021Z"
+    },
+    {
       "id": 1798553373861,
       "amount": 500000,
       "payerId": 1,
@@ -14115,5 +14149,5 @@
     }
   },
   "nextMemberId": 50,
-  "savedAt": "2026-12-29T14:10:37.014Z"
+  "savedAt": "2026-12-29T16:43:04.021Z"
 }
