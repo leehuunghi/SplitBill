@@ -300,6 +300,124 @@
   ],
   "expenses": [
     {
+      "id": 1798553373861,
+      "amount": 500000,
+      "payerId": 1,
+      "splits": [
+        {
+          "memberId": 2,
+          "amount": 18519
+        },
+        {
+          "memberId": 4,
+          "amount": 18519
+        },
+        {
+          "memberId": 5,
+          "amount": 18519
+        },
+        {
+          "memberId": 6,
+          "amount": 18519
+        },
+        {
+          "memberId": 7,
+          "amount": 18519
+        },
+        {
+          "memberId": 8,
+          "amount": 18519
+        },
+        {
+          "memberId": 9,
+          "amount": 18519
+        },
+        {
+          "memberId": 10,
+          "amount": 18519
+        },
+        {
+          "memberId": 11,
+          "amount": 18519
+        },
+        {
+          "memberId": 12,
+          "amount": 18519
+        },
+        {
+          "memberId": 14,
+          "amount": 18519
+        },
+        {
+          "memberId": 18,
+          "amount": 18519
+        },
+        {
+          "memberId": 19,
+          "amount": 18519
+        },
+        {
+          "memberId": 22,
+          "amount": 18519
+        },
+        {
+          "memberId": 31,
+          "amount": 18519
+        },
+        {
+          "memberId": 32,
+          "amount": 18519
+        },
+        {
+          "memberId": 34,
+          "amount": 18519
+        },
+        {
+          "memberId": 35,
+          "amount": 18519
+        },
+        {
+          "memberId": 36,
+          "amount": 18519
+        },
+        {
+          "memberId": 37,
+          "amount": 18519
+        },
+        {
+          "memberId": 39,
+          "amount": 18519
+        },
+        {
+          "memberId": 40,
+          "amount": 18519
+        },
+        {
+          "memberId": 41,
+          "amount": 18519
+        },
+        {
+          "memberId": 46,
+          "amount": 18519
+        },
+        {
+          "memberId": 47,
+          "amount": 18519
+        },
+        {
+          "memberId": 48,
+          "amount": 18519
+        },
+        {
+          "memberId": 49,
+          "amount": 18506
+        }
+      ],
+      "note": "Nhậu",
+      "date": "2026-12-29",
+      "createdAt": "2026-12-29T14:09:33.861Z"
+    },
+    {
       "id": 1798519420852,
       "amount": 70300,
       "payerId": 1,
@@ -14095,5 +14213,5 @@
     }
   },
   "nextMemberId": 50,
-  "savedAt": "2026-12-29T04:43:40.852Z"
+  "savedAt": "2026-12-29T14:09:33.861Z"
 }
