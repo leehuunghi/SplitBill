@@ -300,6 +300,24 @@
   ],
   "expenses": [
     {
+      "id": 1798612621185,
+      "amount": 125000,
+      "payerId": 1,
+      "splits": [
+        {
+          "memberId": 7,
+          "amount": 62500
+        },
+        {
+          "memberId": 11,
+          "amount": 62500
+        }
+      ],
+      "note": "phúc lộc thọ 30/12",
+      "date": "2026-12-30",
+      "createdAt": "2026-12-30T06:37:01.185Z"
+    },
+    {
       "id": 1798562584021,
       "amount": 210000,
       "payerId": 1,
@@ -14149,5 +14167,5 @@
     }
   },
   "nextMemberId": 50,
-  "savedAt": "2026-12-29T16:43:04.021Z"
+  "savedAt": "2026-12-30T06:37:01.185Z"
 }
