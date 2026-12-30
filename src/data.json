@@ -367,12 +367,12 @@
     },
     {
       "id": 1798553373861,
-      "amount": 500000,
+      "amount": 1000000,
       "payerId": 1,
       "splits": [
         {
           "memberId": 3,
-          "amount": 500000
+          "amount": 1000000
         }
       ],
       "note": "Nhậu",
@@ -14181,5 +14181,5 @@
     }
   },
   "nextMemberId": 50,
-  "savedAt": "2026-12-30T06:39:50.828Z"
+  "savedAt": "2026-12-30T06:43:21.507Z"
 }
