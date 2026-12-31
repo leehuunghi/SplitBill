@@ -300,6 +300,20 @@
   ],
   "expenses": [
     {
+      "id": 1798685681753,
+      "amount": 456000,
+      "payerId": 1,
+      "splits": [
+        {
+          "memberId": 7,
+          "amount": 456000
+        }
+      ],
+      "note": "cf cuối năm",
+      "date": "2026-12-30",
+      "createdAt": "2026-12-31T02:54:41.753Z"
+    },
+    {
       "id": 1798612790828,
       "amount": 35684,
       "payerId": 1,
@@ -14181,5 +14195,5 @@
     }
   },
   "nextMemberId": 50,
-  "savedAt": "2026-12-30T06:55:20.917Z"
+  "savedAt": "2026-12-31T02:54:41.753Z"
 }
