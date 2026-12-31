@@ -11646,6 +11646,14 @@
   ],
   "payments": [
     {
+      "id": 1798715098027,
+      "memberId": 3,
+      "amount": 5570267,
+      "type": "pay",
+      "note": "Complete thanh toán",
+      "createdAt": "2026-12-31T11:04:58.027Z"
+    },
+    {
       "id": 1798443357179,
       "memberId": 4,
       "amount": 586000,
@@ -14195,12 +14203,6 @@
   "treasurerAccountNo": "20032412",
   "treasurerAccountName": "Le Huu Nghi",
   "qrCache": {
-    "3": {
-      "checksum": 5570267,
-      "payload": "00020101021238520010A000000727012200069704070108200324120208QRIBFTTA5303704540755702675802VN62080804THAO6304C482",
-      "addInfo": "THAO",
-      "updatedAt": "2026-12-31T11:04:24.927Z"
-    },
     "18": {
       "checksum": 47900,
       "payload": "00020101021238520010A000000727012200069704070108200324120208QRIBFTTA53037045405479005802VN62080804THAI630459C2",
@@ -14209,5 +14211,5 @@
     }
   },
   "nextMemberId": 50,
-  "savedAt": "2026-12-31T11:04:25.820Z"
+  "savedAt": "2026-12-31T11:04:58.027Z"
 }
